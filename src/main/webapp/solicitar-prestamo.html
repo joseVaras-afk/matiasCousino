@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitar Préstamo - CEMC</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+        <div class="logo">
+            <img src="./img/logo.png" alt="Logo Centro Educacional Matías Cousiño">
+            <h1>Control de Activos Fijos y Préstamos</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="solicitar-prestamo.html">Solicitar Préstamo</a></li>
+                <li><a href="inventario.html">Inventario</a></li>
+                <li><a href="reportes.html">Reportes</a></li>
+                <li><a href="login.html">Iniciar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<main class="contenedor">
+    <form class="formulario">
+        <div>
+            <label>Nombre del solicitante:</label>
+        <input type="text" placeholder="Ej: Juan Pérez" required>
+        </div>
+        <div>
+            <label>RUT del solicitante:</label>
+        <input type="text" placeholder="Ej: 12.345.678-9" required>
+        </div>     
+        <div>
+            <label>Curso o asignatura:</label>
+        <input type="text" placeholder="Ej: Electrónica Básica" required> 
+        </div>
+        <div>
+            <label>Laboratorio / Taller:</label>
+        <select required>
+            <option value="">Seleccionar...</option>
+            <option>Electrónica</option>
+            <option>Telecomunicaciones</option>
+        </select>
+        </div>
+        <div>
+            <label>Herramientas/materiales solicitados:</label>
+        <textarea placeholder="Ej: Multímetro, cautín, cables..." required></textarea>
+        </div>
+        <div>
+            <label>Fecha de devolución:</label>
+            <input type="date" required>
+        </div>
+        <div>
+        </div>
+        <button type="submit">Generar solicitud</button>
+    </form>
+</main>
+
+<footer>
+    <p>© 2025 CEMC - Sistema de Control de Activos</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario - CEMC</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <h1>📦 Inventario de Materiales</h1>
+    <nav>
+        <a href="index.html">Inicio</a> |
+        <a href="solicitar-prestamo.html">Solicitar Préstamo</a> |
+        <a href="reportes.html">Reportes</a>
+    </nav>
+</header>
+
+<main class="contenedor">
+    <section class="buscador">
+        <input type="text" placeholder="Buscar herramienta o material...">
+        <select>
+            <option value="">Filtrar por tipo</option>
+            <option>Herramienta</option>
+            <option>Componente Electrónico</option>
+            <option>Instrumento de Medición</option>
+        </select>
+        <button>Buscar</button>
+    </section>
+
+    <table class="tabla-inventario">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Tipo</th>
+                <th>Cantidad</th>
+                <th>Ubicación</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>001</td>
+                <td>Multímetro Digital</td>
+                <td>Instrumento</td>
+                <td>8</td>
+                <td>Taller 2</td>
+            </tr>
+            <tr>
+                <td>002</td>
+                <td>Cautín</td>
+                <td>Herramienta</td>
+                <td>12</td>
+                <td>Bodega Central</td>
+            </tr>
+        </tbody>
+    </table>
+</main>
+
+<footer>
+    <p>© 2025 CEMC - Sistema de Control de Activos</p>
+</footer>
+</body>
+</html>

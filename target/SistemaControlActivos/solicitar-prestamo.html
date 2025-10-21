@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitar Préstamo - CEMC</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <h1>🧰 Solicitud de Préstamo</h1>
+    <nav>
+        <a href="index.html">Inicio</a> |
+        <a href="inventario.html">Inventario</a> |
+        <a href="reportes.html">Reportes</a>
+    </nav>
+</header>
+
+<main class="contenedor">
+    <form class="formulario">
+        <label>Nombre del solicitante:</label>
+        <input type="text" placeholder="Ej: Juan Pérez" required>
+
+        <label>Laboratorio / Taller:</label>
+        <select required>
+            <option value="">Seleccionar...</option>
+            <option>Electrónica</option>
+            <option>Telecomunicaciones</option>
+        </select>
+
+        <label>Herramientas o materiales solicitados:</label>
+        <textarea placeholder="Ej: Multímetro, cautín, cables..." required></textarea>
+
+        <label>Fecha de devolución:</label>
+        <input type="date" required>
+
+        <button type="submit">Generar solicitud</button>
+    </form>
+</main>
+
+<footer>
+    <p>© 2025 CEMC - Sistema de Control de Activos</p>
+</footer>
+</body>
+</html>
